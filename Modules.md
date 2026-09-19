@@ -28,7 +28,7 @@ or:
 
 The LoadAnimation function creates a new animation set, and loads it to the given Actor. An animation set, is a texture, and all other data necessary for an animation. Every Actor must have at least one animation set, even if there is no animation for the actor, i.e. it uses a static, non animated texture.
 
-An animation set can be loaded in 2 ways (as seen above). The first (the long one) is the one I would recommend to use, as despite it's size, is easier to understand for newer programmers, as it specifies all the required information, and creates an `AnimDataStruct` in the function itself, rather than you having to include the file and create your own. An Loading an animation always requires you to specify the following:
+An animation set can be loaded in 2 ways (as seen above). The first (the long one) is the one I would recommend to use, as despite it's size, is easier to understand for newer programmers, as it specifies all the required information, and creates an `AnimDataStruct` in the function itself, rather than you having to include the file and create your own. Loading an animation always requires you to specify the following:
 1. Name of the animation,
 2. The Actor that will have this animation,
 3. The texture, or textures, in a list,
