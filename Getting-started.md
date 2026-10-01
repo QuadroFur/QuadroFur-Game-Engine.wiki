@@ -18,3 +18,5 @@ The next big thing to do is load the project. This is a fairly simple step, so r
 The first thing to do, is to download the project file from the GitHub (here!) Go to the repository main page, press the green `< > Code` button in the top right, and press "Download Zip". Save the zip wherever, and wait for it to download!
 
 <img width="1187" height="auto" alt="image" src="https://github.com/user-attachments/assets/20cc7688-4967-4989-8600-244d45ab1321" />
+
+Once the zip has downloaded, extract the files, and head into them. Inside the folder, will be a few files labeled ".gitignore" and similar, all of which you can ignore. Going into the "QuadroFur's Game Engine" folder, will show a file named `QuadroFur's Game Engine.slnx`. This is the file you are going to want to open with Visual Studio.
