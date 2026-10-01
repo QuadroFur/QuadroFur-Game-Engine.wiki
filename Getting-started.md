@@ -8,5 +8,5 @@ To install the latest Visual Studio, head to the website (https://visualstudio.m
 
 <img width="1541" height="auto" alt="image" src="https://github.com/user-attachments/assets/9d289445-1c5d-4f63-878d-de98fdd53225" />
 <i>I already have Visual Studio installed, so ignore all the ticked, highlighted packages</i>
-<br/>
+
 <br/>Select the "Desktop Development with C++" package, and then press install (also feel free to change the install while downloading setting). This will install both the Visual Studio IDE, and the Microsoft Build Tools we need to get going, like I mentioned earlier.
